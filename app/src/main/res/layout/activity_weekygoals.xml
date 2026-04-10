@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#78009688"
+    tools:context=".WeekygoalsActivity">
+    <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Weekly Goals"
+        android:textSize="25sp"
+        android:textAlignment="center"
+        android:background="@drawable/shape"
+        android:padding="20dp"
+        android:textStyle="bold"
+        android:textColor="#3F51B5"/>
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/goals"
+            android:scaleType="center"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Weekly Goals Plan
+Monday – Set Your Goals
+
+Focus: Planning
+
+Decide how many days you will exercise (e.g., 4–5 days).
+Plan your meals for the week.
+Set a hydration target (e.g., 6–8 glasses of water daily).
+Write down your main fitness goal (e.g., improve stamina).
+Tuesday – Stay Consistent
+
+Focus: Building habits
+
+Follow your exercise routine.
+Drink enough water throughout the day.
+Eat balanced meals.
+Record your daily progress.
+Wednesday – Improve Performance
+
+Focus: Growth
+
+Try to increase reps or workout time slightly.
+Add one healthy snack or fruit to your meals.
+Stretch after exercise.
+Thursday – Review Progress
+
+Focus: Self-check
+
+Check how many workouts you completed.
+Note how your body feels (energy, soreness, mood).
+Adjust workouts if needed.
+Friday – Stay Motivated
+
+Focus: Consistency
+
+Complete your planned workout.
+Encourage yourself to stay disciplined.
+Track your hydration and nutrition.
+Saturday – Challenge Yourself
+
+Focus: Improvement
+
+Try a slightly harder workout.
+Beat your previous record (more reps or longer time).
+Stay active even if not exercising fully.
+Sunday – Reflect and Reset
+
+Focus: Recovery
+
+Rest your body.
+Review what goals you achieved.
+Set new goals for the next week.
+Prepare meals or workout plans for Monday.
+Example Weekly Goals
+Exercise 5 days this week
+Drink 8 glasses of water daily
+Eat at least 2 fruits per day
+Sleep 7–8 hours each night
+Reduce sugary snacks to once per week"
+            android:textSize="20sp"/>
+</LinearLayout>
+</ScrollView>

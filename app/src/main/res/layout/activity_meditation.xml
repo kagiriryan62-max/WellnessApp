@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#78009688"
+    tools:context=".MeditationActivity">
+    <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Meditation"
+        android:textSize="25sp"
+        android:textAlignment="center"
+        android:background="@drawable/shape"
+        android:padding="20dp"
+        android:textStyle="bold"
+        android:textColor="#3F51B5"/>
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/relaxation"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Meditation is a mental practice that involves focusing attention and eliminating distractions to achieve a calm and clear state of mind. It has been practiced for thousands of years to improve mental, emotional, and physical well-being.
+
+Key Facts About Meditation
+
+Meditation helps reduce stress and anxiety by calming the mind and slowing breathing.
+It can improve concentration, memory, and emotional control.
+Regular meditation may help lower blood pressure and improve sleep quality.
+It does not require special equipment and can be done anywhere in a quiet place.
+Even 5–10 minutes daily can provide noticeable benefits over time.
+
+Simple Meditation Method
+
+Sit comfortably in a quiet place with your back straight.
+Close your eyes and focus on your breathing.
+Inhale slowly through your nose and exhale through your mouth.
+If your mind wanders, gently bring your attention back to your breath.
+Continue for 5–10 minutes, gradually increasing time as you get comfortable.
+
+Types of Meditation
+
+Mindfulness Meditation: Focus on the present moment and your surroundings.
+Guided Meditation: Follow instructions from a teacher or audio recording.
+Breathing Meditation: Focus mainly on slow, deep breathing patterns.
+
+Overall, meditation is a simple and effective habit that supports mental clarity, relaxation, and overall health."
+            android:textSize="16sp"/>
+</LinearLayout>
+</ScrollView>

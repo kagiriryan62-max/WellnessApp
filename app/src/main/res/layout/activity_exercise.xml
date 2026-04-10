@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#78009688"
+    tools:context=".ExerciseActivity">
+    <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Start Exercises"
+        android:textSize="25sp"
+        android:textAlignment="center"
+        android:background="@drawable/shape"
+        android:padding="20dp"
+        android:textStyle="bold"
+        android:textColor="#3F51B5"/>
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/relaxation"
+            android:scaleType="center"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Weekly Exercise Routine Plan
+Monday – Upper Body Strength
+
+Focus: Arms, shoulders, chest
+
+Push-ups — 3 sets × 10–15 reps
+Tricep dips (chair) — 3 × 10–12
+Arm circles — 3 × 30 seconds
+Shoulder taps — 3 × 20 taps
+Plank — 3 × 30 seconds
+
+Optional: 5–10 minutes stretching
+
+Tuesday – Cardio
+
+Focus: Heart health and endurance
+
+Jump rope or jumping jacks — 3 × 1 minute
+High knees — 3 × 40 seconds
+Mountain climbers — 3 × 30 seconds
+Jogging or brisk walking — 15–20 minutes
+Wednesday – Lower Body Strength
+
+Focus: Legs and glutes
+
+Squats — 3 × 15 reps
+Lunges — 3 × 10 reps each leg
+Glute bridges — 3 × 15 reps
+Calf raises — 3 × 20 reps
+Wall sit — 3 × 30 seconds
+Thursday – Active Recovery
+
+Focus: Flexibility and relaxation
+
+Light stretching — 10–15 minutes
+Yoga or slow walking — 10–20 minutes
+Friday – Core Workout
+
+Focus: Abs and core strength
+
+Sit-ups — 3 × 15 reps
+Leg raises — 3 × 12 reps
+Russian twists — 3 × 20 reps
+Plank — 3 × 40 seconds
+Bicycle crunches — 3 × 20 reps
+Saturday – Full Body Workout
+
+Focus: Total body strength
+
+Burpees — 3 × 10
+Squats — 3 × 15
+Push-ups — 3 × 12
+Lunges — 3 × 10 each leg
+Mountain climbers — 3 × 30 seconds
+Sunday – Rest Day
+
+Focus: Recovery
+
+Rest completely or take a gentle walk
+Drink enough water
+Stretch lightly if needed
+Warm-Up (Do Before Every Workout)
+
+5–7 minutes:
+
+Jumping jacks — 1 minute
+Arm circles — 30 seconds
+Leg swings — 30 seconds
+Light jogging in place — 1 minute
+Tips for Best Results
+Stay hydrated throughout the day
+Maintain proper form to avoid injury
+Increase repetitions gradually as you get stronger
+Combine this routine with good nutrition and sleep
+Rest if you feel pain (not normal muscle soreness)"
+            android:textSize="16sp"
+            android:padding="15dp"/>
+
+</LinearLayout>
+</ScrollView>

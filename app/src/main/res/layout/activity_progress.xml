@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#78009688"
+    tools:context=".ProgressActivity">
+    <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Check Progress"
+        android:textSize="25sp"
+        android:textAlignment="center"
+        android:background="@drawable/shape"
+        android:padding="20dp"
+        android:textStyle="bold"
+        android:textColor="#3F51B5"/>
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:scaleType="center"
+            android:src="@drawable/activity"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Weekly Activity Progress Plan
+Week 1 – Getting Started
+
+Goal: Build consistency
+
+Exercise 3–4 days per week
+Do light workouts (10–15 minutes)
+Focus on learning correct form
+Record exercises completed
+
+Expected Progress:
+Improved energy and reduced stiffness
+
+Week 2 – Building Routine
+
+Goal: Increase endurance
+
+Exercise 4–5 days per week
+Increase workout time to 15–20 minutes
+Add more repetitions to exercises
+Continue recording progress
+
+Expected Progress:
+Better stamina and improved movement
+
+Week 3 – Increasing Strength
+
+Goal: Improve strength
+
+Exercise 5 days per week
+Increase workout time to 20–25 minutes
+Add new exercises or increase sets
+Track repetitions and time
+
+Expected Progress:
+Stronger muscles and improved balance
+
+Week 4 – Improving Performance
+
+Goal: Enhance fitness level
+
+Exercise 5–6 days per week
+Workout for 25–30 minutes
+Increase intensity slightly
+Review progress and adjust goals
+
+Expected Progress:
+Noticeable strength, endurance, and confidence
+
+How to Track Activity Progress
+
+You can track using a simple table like this:
+
+Daily Activity Log
+
+Day	Exercise Done	Duration	Difficulty Level	Notes
+Monday	Squats, Push-ups	15 min	Easy	Felt energetic
+Tuesday	Jogging	20 min	Medium	Slight fatigue
+Wednesday	Rest	—	—	Recovery day
+Activity Progress Tips
+Set realistic goals (e.g., 20 push-ups in 2 weeks).
+Track time, repetitions, and difficulty level.
+Take progress photos every 2–4 weeks.
+Celebrate small improvements.
+Adjust workouts when they become too easy.
+Stay consistent even on low-motivation days."
+            android:textSize="16sp"/>
+</LinearLayout>
+</ScrollView>

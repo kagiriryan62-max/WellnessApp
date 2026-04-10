@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#78009688"
+    tools:context=".HydrationActivity">
+    <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hydration"
+        android:textSize="25sp"
+        android:textAlignment="center"
+        android:background="@drawable/shape"
+        android:padding="20dp"
+        android:textStyle="bold"
+        android:textColor="#3F51B5"/>
+        <ImageView
+            android:layout_width="450dp"
+            android:layout_height="wrap_content"
+            android:src="@drawable/hydration"
+            android:scaleType="fitCenter"/>
+
+        <TextView
+            android:id="@+id/hydration_alert"
+            android:layout_width="match_parent"
+            android:layout_height="414dp"
+            android:padding="15dp"
+            android:text="Simple Daily Hydration Plan
+
+Morning (6–9 AM):
+Drink 1–2 glasses (250–500 ml) of water after waking up to replace fluids lost overnight.
+
+Mid-Morning (9–12 PM):
+Sip 1 glass (250 ml) of water between meals. Carry a reusable water bottle to remind yourself.
+
+Afternoon (12–4 PM):
+Drink 1–2 glasses (250–500 ml) with lunch and another between activities or classes.
+
+Evening (4–8 PM):
+Have 1 glass (250 ml) after physical activity or before dinner.
+
+Night (8–10 PM):
+Drink ½–1 glass (125–250 ml) if thirsty, but avoid large amounts right before sleep.
+
+General Target:
+Aim for about 2–3 liters of water daily, adjusting based on body size, activity level, and climate. In hot environments or during exercise, increase intake and consider drinks with electrolytes."
+            android:textSize="20sp"/>
+
+
+</LinearLayout>
+</ScrollView>

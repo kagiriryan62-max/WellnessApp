@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#78009688"
+    tools:context=".MotivationActivity">
+    <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Daily Motivation"
+        android:textSize="25sp"
+        android:textAlignment="center"
+        android:background="@drawable/shape"
+        android:padding="20dp"
+        android:textStyle="bold"
+        android:textColor="#3F51B5"/>
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/motivation"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Motivation is the inner drive that encourages a person to take action and achieve goals. It plays an important role in success, productivity, and personal growth.
+
+Key Facts About Motivation
+
+Motivation can be intrinsic (coming from personal interest or enjoyment) or extrinsic (driven by rewards, praise, or deadlines).
+Clear goals increase motivation because they give direction and purpose.
+Small achievements build confidence and momentum, making it easier to stay motivated.
+Motivation often changes over time, so discipline and routine help maintain progress when motivation is low.
+Positive self-talk and a supportive environment can boost motivation and persistence.
+
+Simple Daily Motivation Plan
+
+Set Clear Goals: Write down 1–3 realistic goals for the day.
+Break Tasks into Steps: Divide large tasks into smaller, manageable actions.
+Start with the Hardest Task: Completing difficult work early increases confidence.
+Track Progress: Check off completed tasks to see your achievements.
+Reward Yourself: Give yourself small rewards after finishing important tasks.
+Reflect Daily: Spend a few minutes reviewing what went well and what to improve.
+
+Types of Motivation
+
+Intrinsic Motivation: Doing something because you enjoy it or find it interesting.
+Extrinsic Motivation: Doing something to earn rewards or avoid punishment.
+Achievement Motivation: The desire to accomplish goals and succeed.
+
+Overall, motivation helps people stay focused, overcome challenges, and work steadily toward their goals."
+            android:textSize="16sp"/>
+</LinearLayout>
+</ScrollView>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#78009688"
+    tools:context=".NutritionActivity">
+    <LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nutrition"
+        android:textSize="25sp"
+        android:textAlignment="center"
+        android:background="@drawable/shape"
+        android:padding="20dp"
+        android:textStyle="bold"
+        android:textColor="#3F51B5"/>
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/nutrition"
+            android:scaleType="center"/>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Simple Daily Nutrition Plan
+Breakfast (Energy Starter)
+
+Goal: Boost energy for the day
+Examples:
+
+Oatmeal with milk and fruit
+Eggs with whole-grain bread
+Banana and peanut butter sandwich
+Tea or milk
+Mid-Morning Snack
+
+Goal: Maintain energy levels
+Examples:
+
+Fruit (apple, banana, orange)
+Yogurt
+Handful of nuts
+Lunch (Main Meal)
+
+Goal: Provide balanced nutrients
+Examples:
+
+Rice or ugali
+Beans, chicken, or beef
+Vegetables (spinach, sukuma wiki, carrots)
+Water or fresh juice
+Evening Snack
+
+Goal: Prevent overeating at dinner
+Examples:
+
+Fruit smoothie
+Roasted groundnuts
+Boiled maize or sweet potato
+Dinner (Light but Nutritious)
+
+Goal: Support recovery and digestion
+Examples:
+
+Vegetables with fish or chicken
+Chapati with beans
+Soup with bread
+Nutrition Tips
+Eat at least 3 balanced meals daily.
+Include fruits and vegetables in every meal.
+Limit sugary drinks and junk food.
+Drink 6–8 glasses of water daily.
+Avoid eating late at night when possible.
+Control portion sizes to maintain a healthy weight."
+            android:textSize="20sp"/>
+</LinearLayout>
+</ScrollView>
